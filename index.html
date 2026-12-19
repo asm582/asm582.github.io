@@ -1,0 +1,629 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Abhishek Malvankar · Open-source AI infrastructure</title>
+<meta name="description" content="Abhishek Malvankar, IBM Research: CNCF Batch subproject lead, llm-d SIG Autoscaling co-lead, 37 patent families, KubeCon speaker.">
+<meta property="og:title" content="Abhishek Malvankar · Open-source AI infrastructure">
+<meta property="og:description" content="CNCF Batch subproject lead · llm-d SIG Autoscaling co-lead · 37 patent families · 8 KubeCon talks">
+<link rel="icon" href="img/favicon.png">
+<meta property="og:image" content="https://asm582.github.io/img/headshot.jpg">
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<nav class="top">
+  <div class="wrap">
+    <a class="brand" href="#top"><img src="img/avatar-96.jpg" alt="" width="34" height="34"><span>Abhishek Malvankar</span></a>
+    <ul>
+      <li><a href="#leadership">Leadership</a></li>
+      <li><a href="#impact">Impact</a></li>
+      <li><a href="#recognition">Recognition</a></li>
+      <li><a href="#talks">Talks</a></li>
+      <li><a href="#patents">Patents</a></li>
+      <li><a href="#publications">Publications</a></li>
+    </ul>
+    <a class="btn small primary" href="#contact">Collaborate</a>
+  </div>
+</nav>
+
+<header class="hero" id="top">
+  <div class="wrap">
+    <div class="hero-grid">
+      <div class="hero-text">
+    <div class="eyebrow">IBM Research · Kubernetes · AI infrastructure</div>
+    <h1>Abhishek Malvankar</h1>
+    <p class="lede">I build and lead open-source AI infrastructure that runs on fewer GPUs, and turn it into commercial products: <b>Red Hat OpenShift AI</b> <a class="c" href="#r-rhoai-llmd"></a>, <b>Red Hat OpenShift</b> <a class="c" href="#r-das-docs"></a> and <b>IBM watsonx</b> <a class="c" href="#r-ibm-fm-stack"></a>.</p>
+    <div class="roles">
+      <span class="chip">CNCF Batch subproject lead <a class="c" href="#r-cncf-batch"></a></span>
+      <span class="chip">llm-d SIG Autoscaling co-lead <a class="c" href="#r-llmd-sigs"></a></span>
+      <span class="chip">3× IBM Outstanding Technical Achievement Award</span>
+      <span class="chip">IEEE &amp; ACM program committees</span>
+      <span class="chip">Master Inventor</span>
+    </div>
+    <div class="links">
+      <a class="btn primary" href="#contact">Work with me</a>
+      <a class="btn" href="https://github.com/asm582">GitHub</a>
+      <a class="btn" href="https://www.linkedin.com/in/abhishekmalvankar9/">LinkedIn</a>
+      <a class="btn" href="https://scholar.google.com/citations?user=M_jEJukAAAAJ&amp;hl=en">Scholar</a>
+      <a class="btn" href="https://sessionize.com/abhishek-malvankar">Sessionize</a>
+    </div>
+      </div>
+      <figure class="portrait"><img src="img/headshot.jpg" alt="Abhishek Malvankar" width="400" height="400"></figure>
+    </div>
+
+    <div class="stats">
+      <a class="stat" href="#patents"><span class="n">37</span><span class="l">patent families · 21 granted</span></a>
+      <a class="stat" href="#talks"><span class="n">8</span><span class="l">KubeCon talks, 2023–2027</span></a>
+      <a class="stat" href="#impact"><span class="n">152</span><span class="l">merged PRs in llm-d</span></a>
+      <a class="stat" href="#impact"><span class="n">+37%</span><span class="l">throughput vs. Kubernetes HPA</span></a>
+      <a class="stat" href="#recognition"><span class="n">9</span><span class="l">program committees &amp; review boards</span></a>
+      <a class="stat" href="#patents"><span class="n">3</span><span class="l">Microsoft, Dell, Hitachi cite my patents</span></a>
+    </div>
+  </div>
+</header>
+
+<!-- LEADERSHIP -->
+<section id="leadership">
+  <div class="wrap">
+    <h2>Leadership</h2>
+    <div class="grid2">
+      <div class="card">
+        <div class="icon">◎</div>
+        <h3>CNCF Batch subproject lead</h3>
+        <p>One of three leads <a class="c" href="#r-cncf-batch"></a>. I bring the maintainers of Kueue, Volcano, Armada and YuniKorn together on common batch and AI scheduling practices. Co-author of the 5-part CNCF white paper <em>Cloud Native AI Scheduling Challenges</em> <a class="c" href="#r-cncf-wp"></a>.</p>
+      </div>
+      <div class="card">
+        <div class="icon">↗</div>
+        <h3>llm-d SIG Autoscaling co-lead</h3>
+        <p>I set the roadmap <a class="c" href="#r-llmd-roadmap"></a> and present the community updates <a class="c" href="#r-llmd-meetings"></a>.</p>
+        <div class="kv">
+          <div><b>157</b><span>commits, #3 contributor <a class="c" href="#r-llmd-autoscaling-contrib"></a></span></div>
+          <div><b>152</b><span>PRs merged <a class="c" href="#r-llmd-prs-merged"></a></span></div>
+          <div><b>192</b><span>PRs approved <a class="c" href="#r-llmd-reviews"></a></span></div>
+        </div>
+      </div>
+      <div class="card">
+        <div class="icon">✓</div>
+        <h3>Maintainer</h3>
+        <p>Approver on llm-d-autoscaling <a class="c" href="#r-llmd-owners"></a>, MCAD <a class="c" href="#r-mcad-owners"></a>, InstaScale <a class="c" href="#r-instascale-owners"></a> and the Red Hat DAS operator <a class="c" href="#r-das-owners"></a>.</p>
+      </div>
+      <div class="card">
+        <div class="icon">⌘</div>
+        <h3>Kubernetes design</h3>
+        <p>End-user representative in WG Device Management <a class="c" href="#r-wg-devmgmt"></a>. Co-author of the KServe LLMInferenceService design, with Bloomberg, Nutanix and Red Hat <a class="c" href="#r-kserve-design"></a>.</p>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- IMPACT -->
+<section id="impact">
+  <div class="wrap">
+    <h2>Impact</h2>
+    <div class="tabs" role="tablist">
+      <button role="tab" aria-selected="true" data-tab="p-llmd">llm-d <small>2025–now</small></button>
+      <button role="tab" aria-selected="false" data-tab="p-codeflare">CodeFlare <small>2022–24</small></button>
+      <button role="tab" aria-selected="false" data-tab="p-instaslice">InstaSlice <small>2024–25</small></button>
+      <button role="tab" aria-selected="false" data-tab="p-kserve">KServe <small>2025–now</small></button>
+    </div>
+
+    <div class="panel" id="p-llmd" role="tabpanel">
+      <p class="panel-lede">LLM inference autoscaling that scales GPU servers on tokens and latency, not CPU.</p>
+      <div class="metrics">
+        <div><b>+37%</b><span>effective throughput</span></div>
+        <div><b>10×</b><span>fewer failed requests</span></div>
+        <div class="src">vs. Kubernetes HPA, my IEEE CLOUD 2026 paper <a class="c" href="#r-wva-paper"></a></div>
+      </div>
+      <div class="cols">
+        <div>
+          <h4>Built</h4>
+          <ul>
+            <li>Token-aware autoscaling <a class="c" href="#r-token-aware"></a> and the KEDA + router path <a class="c" href="#r-keda-guide"></a></li>
+            <li>Kueue-based GPU sharing between models <a class="c" href="#r-kueue-guide"></a></li>
+            <li>SLO-driven autoscaling, together with Google <a class="c" href="#r-slo-guide"></a></li>
+          </ul>
+        </div>
+        <div>
+          <h4>Landed</h4>
+          <ul class="impact">
+            <li>Core part of every llm-d release since v0.5 <a class="c" href="#r-llmd-v05"></a></li>
+            <li>Ships in Red Hat OpenShift AI <a class="c" href="#r-rhoai-llmd"></a></li>
+            <li>KServe v0.17 builds on llm-d <a class="c" href="#r-kserve017"></a></li>
+            <li>Google's xAS names it as its first example <a class="c" href="#r-xas"></a></li>
+          </ul>
+        </div>
+      </div>
+    </div>
+
+    <div class="panel" id="p-codeflare" role="tabpanel" hidden>
+      <p class="panel-lede">Gang scheduling and all-or-nothing scaling for foundation-model training.</p>
+      <div class="metrics">
+        <div><b>All</b><span>IBM FM training on Vela from late 2022 <a class="c" href="#r-ibm-fm-stack"></a></span></div>
+        <div><b>332→144 s</b><span>avg. job time at 512 GPUs <a class="c" href="#r-mcad-kwok"></a></span></div>
+      </div>
+      <div class="cols">
+        <div>
+          <h4>Built</h4>
+          <ul>
+            <li>Created InstaScale <a class="c" href="#r-instascale-pr"></a><a class="c" href="#r-instascale-blog"></a></li>
+            <li>#2 contributor to MCAD (131 commits) <a class="c" href="#r-mcad-contrib"></a>: quotas <a class="c" href="#r-mcad-quota"></a>, preemption <a class="c" href="#r-mcad-preempt"></a></li>
+            <li>Ray integration, with Anyscale <a class="c" href="#r-anyscale-blog"></a></li>
+          </ul>
+        </div>
+        <div>
+          <h4>Landed</h4>
+          <ul class="impact">
+            <li>Trained IBM Granite and NASA–IBM Prithvi <a class="c" href="#r-annual-letter"></a><a class="c" href="#r-nasa"></a></li>
+            <li>Shipped in Red Hat OpenShift AI <a class="c" href="#r-rhoai28"></a></li>
+            <li>PyTorch TorchX scheduler <a class="c" href="#r-torchx"></a>; AWS samples <a class="c" href="#r-aws-sample"></a></li>
+            <li>Carried upstream into Kueue <a class="c" href="#r-kueue-appwrapper"></a> and Kubernetes <a class="c" href="#r-provreq"></a></li>
+          </ul>
+        </div>
+      </div>
+    </div>
+
+    <div class="panel" id="p-instaslice" role="tabpanel" hidden>
+      <p class="panel-lede">Right-sized NVIDIA MIG slices, created on demand. Shipped by Red Hat as the Dynamic Accelerator Slicer.</p>
+      <div class="metrics">
+        <div><b>36%</b><span>shorter mean job time (ICPE 2026) <a class="c" href="#r-icpe"></a></span></div>
+        <div><b>163</b><span>commits, top contributor <a class="c" href="#r-instaslice-commits"></a></span></div>
+      </div>
+      <div class="cols">
+        <div>
+          <h4>Built</h4>
+          <ul>
+            <li>Lead developer of the operator <a class="c" href="#r-das-design"></a><a class="c" href="#r-das-packing"></a></li>
+            <li>Patent: MIG-aware autoscaling <a class="c" href="#r-pat-467"></a></li>
+            <li>Red Hat Developer article <a class="c" href="#r-redhat-dev"></a></li>
+          </ul>
+        </div>
+        <div>
+          <h4>Landed</h4>
+          <ul class="impact">
+            <li>Red Hat OpenShift 4.19/4.20 (Tech Preview) <a class="c" href="#r-das-docs"></a></li>
+            <li>NVIDIA GPU Operator changed for it <a class="c" href="#r-nvidia-pr"></a><a class="c" href="#r-nvidia-release"></a></li>
+            <li>Main example of Kueue KEP-2937 <a class="c" href="#r-kep2937"></a></li>
+            <li>Cited by UC Berkeley (Stoica et al.) <a class="c" href="#r-berkeley"></a></li>
+          </ul>
+        </div>
+      </div>
+    </div>
+
+    <div class="panel" id="p-kserve" role="tabpanel" hidden>
+      <p class="panel-lede">Helped design KServe's LLM serving API, which is now built on llm-d.</p>
+      <div class="metrics">
+        <div><b>38</b><span>KServe enterprise adopters <a class="c" href="#r-kserve-adopters"></a></span></div>
+        <div><b>v0.17</b><span>production-ready LLM serving on llm-d <a class="c" href="#r-kserve017"></a></span></div>
+      </div>
+      <div class="cols">
+        <div>
+          <h4>Built</h4>
+          <ul>
+            <li>Co-author of the approved LLMInferenceService design, with Bloomberg, Nutanix and Red Hat <a class="c" href="#r-kserve-design"></a></li>
+            <li>Core team of llm-d ModelService (34 PRs) <a class="c" href="#r-ms-prs"></a>, which inspired the design's first phase <a class="c" href="#r-kserve-design"></a></li>
+            <li>Reviewed KServe's LLM autoscaling API and its implementation <a class="c" href="#r-kserve-reviews"></a></li>
+          </ul>
+        </div>
+        <div>
+          <h4>Landed</h4>
+          <ul class="impact">
+            <li>KServe v0.17: LLM serving “built on the llm-d framework” <a class="c" href="#r-kserve017"></a></li>
+            <li>Autoscaling API made general after my review <a class="c" href="#r-kserve-comment"></a><a class="c" href="#r-kserve-api"></a></li>
+            <li>LLMInferenceService is KServe's documented LLM API <a class="c" href="#r-kserve-llmisvc"></a></li>
+            <li>Adopters include Bloomberg, NVIDIA and Tesla <a class="c" href="#r-kserve-adopters"></a><a class="c" href="#r-tesla"></a></li>
+          </ul>
+        </div>
+      </div>
+    </div>
+
+    <h3 class="minor" id="adoption">Where it runs</h3>
+    <div class="logos">
+      <span>Google Cloud <a class="c" href="#r-gke"></a></span>
+      <span>AWS <a class="c" href="#r-aws"></a></span>
+      <span>KServe <a class="c" href="#r-kserve017"></a></span>
+      <span>Tesla <a class="c" href="#r-tesla"></a></span>
+      <span>Red Hat <a class="c" href="#r-rhoai-llmd"></a></span>
+      <span>IBM Vela <a class="c" href="#r-ibm-fm-stack"></a></span>
+      <span>NVIDIA <a class="c" href="#r-nvidia-release"></a></span>
+      <span>PyTorch <a class="c" href="#r-torchx"></a></span>
+      <span>Mistral AI · Cohere · JetBrains <a class="c" href="#r-llmd-adopters"></a></span>
+    </div>
+    <p class="note">Project-level adoption of llm-d, CodeFlare and InstaSlice, which are team efforts.</p>
+
+    <h3 class="minor">Upstream changes I drove</h3>
+    <ol class="timeline">
+      <li><span class="when">2022→23</span> <b>Kubernetes ProvisioningRequest</b>: from my autoscaler issue <a class="c" href="#r-autoscaler-issue"></a> to the shipped feature <a class="c" href="#r-provreq"></a></li>
+      <li><span class="when">2024</span> <b>NVIDIA device plugin v0.16</b>: dynamic MIG support, requested in my issue <a class="c" href="#r-nvidia-issue"></a><a class="c" href="#r-nvidia-pr"></a></li>
+      <li><span class="when">2024</span> <b>Kueue resource transformers</b>: built for InstaSlice <a class="c" href="#r-kep2937"></a><a class="c" href="#r-mig-slides"></a></li>
+      <li><span class="when">2024→25</span> <b>Kueue AppWrapper</b>: MCAD's design, from my Kueue issue <a class="c" href="#r-kueue-issue"></a><a class="c" href="#r-kueue-appwrapper"></a></li>
+      <li><span class="when">2026</span> <b>KServe v0.17 autoscaling API</b>: generalized after my review <a class="c" href="#r-kserve-comment"></a><a class="c" href="#r-kserve-api"></a></li>
+    </ol>
+  </div>
+</section>
+
+<!-- RECOGNITION -->
+<section id="recognition">
+  <div class="wrap">
+    <h2>Recognition &amp; reviewing</h2>
+
+    <div class="otaa">
+      <div class="otaa-head">
+        <div class="medal big">3×</div>
+        <div>
+          <h3>IBM Outstanding Technical Achievement Award</h3>
+          <p>Three awards for leading open-source AI infrastructure and driving its adoption in IBM and Red Hat products.</p>
+        </div>
+      </div>
+      <ol class="otaa-list">
+        <li><span class="yr">2025</span><span>Cloud-native AI platform contributions to open source and <b>Red Hat OpenShift AI</b></span><span class="proj">InstaSlice · llm-d</span></li>
+        <li><span class="yr">2024</span><span>Speed and scale of commercializing research to create the <b>IBM watsonx</b> platform</span><span class="proj">CodeFlare</span></li>
+        <li><span class="yr">2023</span><span><b>Foundation-model infrastructure</b> and stack</span><span class="proj">MCAD · InstaScale</span></li>
+      </ol>
+    </div>
+
+    <div class="awards two">
+      <div class="award">
+        <div class="medal">✦</div>
+        <div><h3>IBM Master Inventor</h3><p>37 patent families · 21 granted <a class="c" href="#r-patents-search"></a></p></div>
+      </div>
+      <div class="award">
+        <div class="medal">⟨/⟩</div>
+        <div><h3>IBM Open Source Strategic Committer</h3><p>Credly badge <a class="c" href="#r-osc-badge"></a></p></div>
+      </div>
+    </div>
+
+    <h3 class="minor">Program committees &amp; peer review</h3>
+    <div class="pc-grid">
+      <a class="pc" href="https://services.conferences.computer.org/2026/cloud/cloud-organizers"><span class="kind">IEEE · Conference</span><b>IEEE CLOUD 2026</b><span>Technical Program Committee</span><span class="v">✓ listed</span></a>
+      <a class="pc" href="https://www.computingfrontiers.org/2026/orga.html"><span class="kind">ACM · Conference</span><b>ACM Computing Frontiers 2026</b><span>Technical Program Committee</span><span class="v">✓ listed</span></a>
+      <div class="pc"><span class="kind">IEICE · Journal</span><b>IEICE Transactions on Information and Systems</b><span>Reviewer, 2026</span></div>
+      <div class="pc"><span class="kind">NeurIPS · Workshop</span><b>NeurIPS 2026 AABA4ET</b><span>Reviewer, Agentic AI Benchmarks workshop</span></div>
+      <a class="pc" href="https://llm-ai.github.io/llmai/"><span class="kind">KDD · Workshop</span><b>KDD 2023 LLM-AI</b><span>Program Committee, Large-scale AI Models workshop</span></a>
+      <div class="pc"><span class="kind">AMIA · Conference</span><b>AMIA 2026 Amplify Informatics</b><span>Reviewer</span></div>
+      <a class="pc oss" href="https://events.linuxfoundation.org/open-source-summit-europe/program/program-committee/"><span class="kind">Linux Foundation</span><b>Open Source Summit Europe 2026</b><span>Program Committee · AI + Data</span><span class="v">✓ listed</span></a>
+      <a class="pc oss" href="https://events.linuxfoundation.org/open-source-summit-india/program/program-committee/"><span class="kind">Linux Foundation</span><b>Open Source Summit India 2026</b><span>Program Committee</span><span class="v">✓ listed</span></a>
+      <div class="pc oss"><span class="kind">CNCF · KubeCon co-located</span><b>Cloud Native &amp; Kubernetes AI Day NA 2024</b><span>Program Committee</span></div>
+    </div>
+
+    <h3 class="minor">Code review</h3>
+    <div class="kv big">
+      <div><b>192</b><span>llm-d PRs approved <a class="c" href="#r-llmd-reviews"></a></span></div>
+      <div><b>84</b><span>CodeFlare PRs reviewed <a class="c" href="#r-codeflare-reviews"></a></span></div>
+      <div><b>3</b><span>KServe API PRs reviewed <a class="c" href="#r-kserve-reviews"></a></span></div>
+    </div>
+  </div>
+</section>
+
+<!-- TALKS -->
+<section id="talks">
+  <div class="wrap">
+    <h2>KubeCon talks</h2>
+    <div class="talks">
+      <article class="talk" data-slides="slides/2027-eu-inference-pod-startup.pdf">
+        <div class="thumb none alt"><span>KubeCon EU 2027</span><em class="upcoming">Upcoming</em></div>
+        <div class="body">
+          <div class="meta">2027 · Barcelona · 16 Mar</div>
+          <h3>Unravelling Every Knob for Fast Inference Pod Startup, and Which Ones Work Together</h3>
+          <div class="with">with Alessandro Di Stefano</div>
+          <div class="acts"><a href="https://events.linuxfoundation.org/kubecon-cloudnativecon-europe/program/schedule/?all-sessions=ai-inference-plus-infrastructure">Schedule</a><a href="https://sessionize.com/s/abhishek-malvankar/unravelling-every-knob-for-fast-inference-pod-star/200679">Abstract</a></div>
+        </div>
+      </article>
+      <article class="talk" data-slides="slides/2026-na-llm-autoscaling-llm-d.pdf">
+        <div class="thumb none"><span>KubeCon NA 2026</span></div>
+        <div class="body">
+          <div class="meta">2026 · Salt Lake City · Cloud Native AI + Inference Day</div>
+          <h3>Best Practices for LLM Autoscaling from the llm-d Ecosystem</h3>
+          <div class="with">with Jiazhou Gao, Anthropic</div>
+          <div class="acts"><a href="https://events.linuxfoundation.org/kubecon-cloudnativecon-north-america/co-located-events/cncf-hosted-co-located-schedule/">Schedule</a><a href="https://sessionize.com/s/abhishek-malvankar/best-practices-for-llm-autoscaling-from-the-llm-d-/200676">Abstract</a></div>
+        </div>
+      </article>
+      <article class="talk" data-slides="slides/2026-eu-federated-llm-d.pdf">
+        <div class="thumb none"><span>KubeCon EU 2026</span></div>
+        <div class="body">
+          <div class="meta">2026 · Amsterdam · Cloud Native AI Day</div>
+          <h3>Federated llm-d: Distributed Inference Beyond Cluster Boundaries</h3>
+          <div class="with">with Madhuri Yechuri, Elotl</div>
+          <div class="acts"><a href="https://sessionize.com/s/abhishek-malvankar/federated-llm-d-elevating-distributed-inference-be/169977">Abstract</a></div>
+        </div>
+      </article>
+      <article class="talk" data-slides="slides/2025-na-data-locality-panel.pdf">
+        <a class="thumb" href="https://www.youtube.com/watch?v=NUR0bFPchks"><img loading="lazy" src="https://i.ytimg.com/vi/NUR0bFPchks/hqdefault.jpg" alt=""></a>
+        <div class="body">
+          <div class="meta">2025 · Atlanta · Panel</div>
+          <h3>Cracking the Data Locality Puzzle</h3>
+          <div class="with">with G-Research, VAST Data, NVIDIA, Distributive</div>
+          <div class="acts"><a href="https://www.youtube.com/watch?v=NUR0bFPchks">▶ Video</a><a href="https://sessionize.com/s/abhishek-malvankar/cracking-the-data-locality-puzzle/148975">Abstract</a></div>
+        </div>
+      </article>
+      <article class="talk" data-slides="slides/2024-na-incremental-gpu-slicing.pdf">
+        <a class="thumb" href="https://www.youtube.com/watch?v=L-MWngQkZ88"><img loading="lazy" src="https://i.ytimg.com/vi/L-MWngQkZ88/hqdefault.jpg" alt=""></a>
+        <div class="body">
+          <div class="meta">2024 · Salt Lake City</div>
+          <h3>Incremental GPU Slicing in Action</h3>
+          <div class="with">with Olivier Tardieu, IBM Research</div>
+          <div class="acts"><a href="https://www.youtube.com/watch?v=L-MWngQkZ88">▶ Video</a><a href="https://research.ibm.com/publications/incremental-gpu-slicing-in-action">Abstract</a></div>
+        </div>
+      </article>
+      <article class="talk" data-slides="slides/2024-eu-dra-gpu-slicing.pdf">
+        <a class="thumb" href="https://www.youtube.com/watch?v=hk2R51pw-Xg"><img loading="lazy" src="https://i.ytimg.com/vi/hk2R51pw-Xg/hqdefault.jpg" alt=""></a>
+        <div class="body">
+          <div class="meta">2024 · Paris</div>
+          <h3>Unleashing the Power of DRA for Just-in-Time GPU Slicing</h3>
+          <div class="with">with Olivier Tardieu, IBM Research</div>
+          <div class="acts"><a href="https://www.youtube.com/watch?v=hk2R51pw-Xg">▶ Video</a><a href="https://research.ibm.com/publications/unleashing-the-power-of-dra-dynamic-resource-allocation-for-just-in-time-gpu-slicing">Abstract</a></div>
+        </div>
+      </article>
+      <article class="talk" data-slides="slides/2024-eu-llm-serving-dra.pdf">
+        <a class="thumb" href="https://www.youtube.com/watch?v=kS7wGeyd3b4"><img loading="lazy" src="https://i.ytimg.com/vi/kS7wGeyd3b4/hqdefault.jpg" alt=""></a>
+        <div class="body">
+          <div class="meta">2024 · Paris · Lightning</div>
+          <h3>Best Practices for LLM Serving with DRA</h3>
+          <div class="with">with Chen Wang, IBM Research</div>
+          <div class="acts"><a href="https://www.youtube.com/watch?v=kS7wGeyd3b4">▶ Video</a><a href="https://research.ibm.com/publications/best-practices-for-llm-serving-with-dra">Abstract</a></div>
+        </div>
+      </article>
+      <article class="talk" data-slides="slides/2023-na-mcad.pdf">
+        <a class="thumb" href="https://www.youtube.com/watch?v=Sg_7FP_CF9M"><img loading="lazy" src="https://i.ytimg.com/vi/Sg_7FP_CF9M/hqdefault.jpg" alt=""></a>
+        <div class="body">
+          <div class="meta">2023 · Chicago · AI + HPC Day</div>
+          <h3>Training Foundation Model Workloads on Kubernetes at Scale with MCAD</h3>
+          <div class="with">with Olivier Tardieu, IBM Research</div>
+          <div class="acts"><a href="https://www.youtube.com/watch?v=Sg_7FP_CF9M">▶ Video</a><a href="https://research.ibm.com/publications/training-foundation-model-workloads-on-kubernetes-at-scale-with-mcad">Abstract</a></div>
+        </div>
+      </article>
+    </div>
+    <p class="note">Also: llm-d community autoscaling updates <a class="c" href="#r-llmd-mtg-1"></a><a class="c" href="#r-llmd-mtg-2"></a> and Kubernetes WG Batch talks <a class="c" href="#r-wg-batch"></a><a class="c" href="#r-wg-batch-rec"></a>. Newer session proposals are on <a href="https://sessionize.com/abhishek-malvankar">Sessionize</a>.</p>
+  </div>
+</section>
+
+<!-- PATENTS -->
+<section id="patents">
+  <div class="wrap">
+    <h2>Patents</h2>
+    <p class="sub">37 US patent families, 21 granted <a class="c" href="#r-patents-search"></a>. Examiners cite them in filings by <b>Microsoft</b>, <b>Dell</b> and <b>Hitachi</b> <a class="c" href="#r-cited-772"></a><a class="c" href="#r-cited-553"></a>.</p>
+    <div class="tablewrap">
+      <table>
+        <thead><tr><th>AI infrastructure (first inventor on 10 of 11)</th><th>Status</th></tr></thead>
+        <tbody>
+          <tr><td><a href="https://patents.google.com/patent/US12455772B2/en">Allocating computing resources using a machine learning model</a> <span class="badge">Cited by Microsoft, Dell</span></td><td><span class="badge ok">Granted</span></td></tr>
+          <tr><td><a href="https://patents.google.com/patent/US20240403143A1/en">Dynamically add nodes to a cluster for AI workloads</a></td><td><span class="badge ok">Granted</span></td></tr>
+          <tr><td><a href="https://patents.google.com/patent/US12688074B2/en">Dynamic computing resource management</a></td><td><span class="badge ok">Granted</span></td></tr>
+          <tr><td><a href="https://patents.google.com/patent/US12461830B2/en">Resource-aware workload reallocation across clouds</a> <span class="muted">(co-inventor)</span></td><td><span class="badge ok">Granted</span></td></tr>
+          <tr><td><a href="https://patents.google.com/patent/US20250028553A1/en">Optimizing job preemption using dynamic and static information</a> <span class="badge">Cited by Hitachi</span></td><td>Pending</td></tr>
+          <tr><td><a href="https://patents.google.com/patent/US20260073467A1/en">Multi-instance GPU aware autoscaling in AI model service</a></td><td>Pending</td></tr>
+          <tr><td><a href="https://patents.google.com/patent/US20260065017A1/en">Unified quota management for heterogeneous resources</a></td><td>Pending</td></tr>
+          <tr><td><a href="https://patents.google.com/patent/US20260162023A1/en">Intelligent node scale-out for clusters</a></td><td>Pending</td></tr>
+          <tr><td><a href="https://patents.google.com/patent/US20250181410A1/en">Improve workload scheduling by identifying faults</a></td><td>Pending</td></tr>
+          <tr><td><a href="https://patents.google.com/patent/US20250094225A1/en">Dynamically generating instance types</a></td><td>Pending</td></tr>
+          <tr><td><a href="https://patents.google.com/patent/US20250004845A1/en">Usage optimization and recommendations in hybrid cloud</a></td><td>Pending</td></tr>
+        </tbody>
+      </table>
+    </div>
+    <details class="more">
+      <summary>26 earlier families: security, blockchain, healthcare (17 granted)</summary>
+      <ul class="plist">
+        <li><a href="https://patents.google.com/patent/US10979452B2/en">Blockchain-based malware containment</a></li>
+        <li><a href="https://patents.google.com/patent/US11100593B2/en">Detecting unauthorized content consumption via social data</a></li>
+        <li><a href="https://patents.google.com/patent/US11184436B2/en">Automated storage selection with blockchain and NLP</a></li>
+        <li><a href="https://patents.google.com/patent/US11250937B2/en">Sharing and utilizing healthcare data</a></li>
+        <li><a href="https://patents.google.com/patent/US11334333B1/en">Adaptive configuration files for compliance</a></li>
+        <li><a href="https://patents.google.com/patent/US11416474B2/en">Blockchain-based software library access management</a></li>
+        <li><a href="https://patents.google.com/patent/US11487400B1/en">Multidimensional UI with electronic pen for holographic projection</a></li>
+        <li><a href="https://patents.google.com/patent/US11520564B2/en">Intelligent recommendations for program code</a></li>
+        <li><a href="https://patents.google.com/patent/US11556385B2/en">Cognitive processing resource allocation</a></li>
+        <li><a href="https://patents.google.com/patent/US11711226B2/en">Visualizing web conference participants in subgroups</a></li>
+        <li><a href="https://patents.google.com/patent/US11755998B2/en">Smart data annotation in blockchain networks</a></li>
+        <li><a href="https://patents.google.com/patent/US11775655B2/en">Risk assessment of a container build</a></li>
+        <li><a href="https://patents.google.com/patent/US11789774B2/en">Workload scheduling in a distributed shared environment</a></li>
+        <li><a href="https://patents.google.com/patent/US11917088B2/en">Device identity in blockchain permissioning</a></li>
+        <li><a href="https://patents.google.com/patent/US12111820B2/en">Secure provisioning of blockchain infrastructure</a></li>
+        <li><a href="https://patents.google.com/patent/US12254393B2/en">Risk assessment of a container build (continuation)</a></li>
+        <li><a href="https://patents.google.com/patent/US12405827B2/en">Cognitive allocation of specialized hardware</a></li>
+        <li><a href="https://patents.google.com/patent/US20200279621A1/en">Summarization of electronic medical records</a> <span class="muted">app.</span></li>
+        <li><a href="https://patents.google.com/patent/US20210249110A1/en">Encounter-based electronic medical record</a> <span class="muted">app.</span></li>
+        <li><a href="https://patents.google.com/patent/US20220051129A1/en">Blockchain-enabled model drift management</a> <span class="muted">app.</span></li>
+        <li><a href="https://patents.google.com/patent/US20220221374A1/en">Acoustic profiling to detect loose parts</a> <span class="muted">app.</span></li>
+        <li><a href="https://patents.google.com/patent/US20220291953A1/en">Validating hosts with AI before scheduling</a> <span class="muted">app.</span></li>
+        <li><a href="https://patents.google.com/patent/US20240126526A1/en">Building reliable and fast container images</a> <span class="muted">app.</span></li>
+        <li><a href="https://patents.google.com/patent/US20240184609A1/en">Virtualized environment cluster utilization</a> <span class="muted">app.</span></li>
+        <li><a href="https://patents.google.com/patent/US20240311118A1/en">AI-based operator install advisor</a> <span class="muted">app.</span></li>
+        <li><a href="https://patents.google.com/patent/US20240391482A1/en">AR projection of predicted high-risk movements</a> <span class="muted">app.</span></li>
+      </ul>
+    </details>
+  </div>
+</section>
+
+<!-- PUBLICATIONS -->
+<section id="publications">
+  <div class="wrap">
+    <h2>Publications</h2>
+    <p class="sub">53 citations on my peer-reviewed papers <a class="c" href="#r-scholar"></a>.</p>
+    <div class="wp-series">
+      <div class="wp-head">
+        <div><span class="wp-tag">CNCF white paper series · Nov 2026</span>
+        <h3>Cloud Native AI Scheduling Challenges</h3>
+        <p>Co-author of the five-part CNCF series on scheduling AI workloads on Kubernetes, with Yuan Tang, Kevin Hannon, Alex Scammon, Marlow Warnicke and others <a class="c" href="#r-cncf-wp"></a>.</p></div>
+      </div>
+      <div class="wp-grid">
+        <a class="wp" href="https://www.cncf.io/wp-content/uploads/2026/11/02_1Understanding-AI-Workloads-for-Kubernetes-Scheduling_CNCF_Whitepaper.pdf" target="_blank" rel="noopener"><span class="part">Part 1</span><b>Understanding AI Workloads for Kubernetes Scheduling</b><span class="pdf">PDF · 13 pages ↗</span></a>
+        <a class="wp" href="https://www.cncf.io/wp-content/uploads/2026/11/02_2Scheduling-Fundamentals-for-AI-Workloads_CNCF_Whitepaper.pdf" target="_blank" rel="noopener"><span class="part">Part 2</span><b>Scheduling Fundamentals for AI Workloads</b><span class="pdf">PDF · 9 pages ↗</span></a>
+        <a class="wp" href="https://www.cncf.io/wp-content/uploads/2026/11/02_3Job-Orchestration-Challenges-for-AI-Workloads_CNCF_Whitepaper.pdf" target="_blank" rel="noopener"><span class="part">Part 3</span><b>Job Orchestration Challenges for AI Workloads</b><span class="pdf">PDF · 9 pages ↗</span></a>
+        <a class="wp" href="https://www.cncf.io/wp-content/uploads/2026/11/02_4Resource-and-Infrastructure-Challenges_CNCF_Whitepaper.pdf" target="_blank" rel="noopener"><span class="part">Part 4</span><b>Resource and Infrastructure Challenges for AI Workloads</b><span class="pdf">PDF · 12 pages ↗</span></a>
+        <a class="wp" href="https://www.cncf.io/wp-content/uploads/2026/11/02_5Solutions-and-Practical-Guidance_CNCF_Whitepaper.pdf" target="_blank" rel="noopener"><span class="part">Part 5</span><b>Solutions and Practical Guidance for AI Workload Scheduling</b><span class="pdf">PDF · 14 pages ↗</span></a>
+      </div>
+    </div>
+    <div class="grid2">
+      <div>
+        <h4 class="label">Papers</h4>
+        <ul class="pubs">
+          <li><a href="https://arxiv.org/abs/2603.09730">WVA: A Global Optimization Control Plane for llm-d</a><span>IEEE CLOUD 2026 · first author</span></li>
+          <li><a href="https://doi.org/10.1109/TPS-ISA48467.2019.00036">Malware Containment in Cloud</a><span>IEEE TPS-ISA 2019 · first author</span></li>
+          <li><a href="https://doi.org/10.1109/CLOUD.2017.95">Compliance-Aware Provisioning of Containers on Cloud</a><span>IEEE CLOUD 2017</span></li>
+          <li><a href="https://doi.org/10.1109/CLOUD.2017.109">Risk-Based Packet Routing for Compliance-Preserving SDN</a><span>IEEE CLOUD 2017</span></li>
+          <li><a href="https://pmc.ncbi.nlm.nih.gov/articles/PMC8075522/">Timely and Efficient AI Insights on EHR</a><span>AMIA 2020</span></li>
+        </ul>
+      </div>
+      <div>
+        <h4 class="label">Writing</h4>
+        <ul class="pubs">
+          <li><a href="https://developers.redhat.com/articles/2025/05/06/benefits-dynamic-gpu-slicing-openshift">The benefits of dynamic GPU slicing in OpenShift</a><span>Red Hat Developer, 2025</span></li>
+          <li><a href="https://medium.com/codeflare/instascale-aggregate-node-scaler-for-guaranteed-execution-of-ai-workloads-9a065cf76627">InstaScale: Aggregate node scaler for AI workloads</a><span>CodeFlare blog, 2023</span></li>
+          <li><a href="https://www.anyscale.com/blog/gang-scheduling-ray-clusters-on-kubernetes-with-multi-cluster-app-dispatcher">Gang Scheduling Ray Clusters on Kubernetes</a><span>Anyscale blog, 2022</span></li>
+        </ul>
+      </div>
+    </div>
+    <h4 class="label" style="margin-top:28px">Cited by</h4>
+    <div class="logos small">
+      <span>Google GKE Labs <a class="c" href="#r-xas"></a></span>
+      <span>UC Berkeley <a class="c" href="#r-berkeley"></a></span>
+      <span>Imperial College London <a class="c" href="#r-imperial"></a></span>
+      <span>UC San Diego <a class="c" href="#r-ucsd"></a></span>
+      <span>Shanghai Jiao Tong Univ. <a class="c" href="#r-goodserve"></a></span>
+      <span>ICPE 2026 <a class="c" href="#r-icpe"></a></span>
+    </div>
+  </div>
+</section>
+
+<!-- CONTACT -->
+<section id="contact">
+  <div class="wrap">
+    <div class="contact">
+      <div class="contact-copy">
+        <h2>Let's build together</h2>
+        <p>I'm open to collaboration on:</p>
+        <ul class="ticks">
+          <li>LLM inference and autoscaling (llm-d, KServe)</li>
+          <li>Batch and AI scheduling on Kubernetes</li>
+          <li>GPU sharing, DRA and MIG</li>
+          <li>Research papers, talks and panels</li>
+        </ul>
+        <div class="links">
+          <a class="btn" href="https://www.linkedin.com/in/abhishekmalvankar9/">LinkedIn</a>
+          <a class="btn" href="https://github.com/asm582">GitHub</a>
+        </div>
+      </div>
+      <form class="contact-form" id="contact-form">
+        <div class="row">
+          <label>Name<input name="name" required autocomplete="name"></label>
+          <label>Email<input name="email" type="email" required autocomplete="email"></label>
+        </div>
+        <label>Organization <span class="opt">optional</span><input name="organization" autocomplete="organization"></label>
+        <fieldset class="topics">
+          <legend>Topic</legend>
+          <label><input type="radio" name="topic" value="Open-source collaboration" checked><span>Open source</span></label>
+          <label><input type="radio" name="topic" value="Research collaboration"><span>Research</span></label>
+          <label><input type="radio" name="topic" value="Speaking / panel"><span>Speaking</span></label>
+          <label><input type="radio" name="topic" value="Other"><span>Other</span></label>
+        </fieldset>
+        <label>Message<textarea name="message" rows="5" required placeholder="What would you like to work on?"></textarea></label>
+        <input type="text" name="_gotcha" class="hp" tabindex="-1" autocomplete="off" aria-hidden="true">
+        <button class="btn primary" type="submit">Send message</button>
+        <div class="form-status" role="status"></div>
+      </form>
+    </div>
+  </div>
+</section>
+
+<!-- SOURCES -->
+<section id="references">
+  <div class="wrap">
+    <details class="sources" id="sources">
+      <summary><h2>Sources</h2><span>76 public references, pinned to commits where possible. Counts as of Oct 2026.</span></summary>
+      <ol class="refs" id="refs">
+      <li id="r-cncf-batch">CNCF TAG Workloads Foundation, Batch subproject README: Subproject Leads Alex Scammon, Marlow Warnicke, Abhishek Malvankar. <a href="https://github.com/cncf/toc/blob/4529bab5d58de7556eba16a16808f3c4bb4dce69/tags/tag-workloads-foundation/subprojects/batch/README.md">cncf/toc</a></li>
+      <li id="r-llmd-sigs">llm-d Special Interest Groups (SIGS.md): SIG Autoscaling leadership. <a href="https://github.com/llm-d/llm-d/blob/1c8dae3b11f251ee906d6bed704ebfd31eed82e8/SIGS.md">llm-d/llm-d</a></li>
+      <li id="r-llmd-owners">llm-d-autoscaling OWNERS file (approvers). <a href="https://github.com/llm-d/llm-d-autoscaling/blob/20167781fdd8d943b93442079b623144ef8df5f3/OWNERS">llm-d/llm-d-autoscaling</a></li>
+      <li id="r-patents-search">Google Patents, inventor search “Abhishek Malvankar”. <a href="https://patents.google.com/?inventor=Abhishek+Malvankar">patents.google.com</a></li>
+      <li id="r-llmd-prs-merged">GitHub search: merged pull requests by asm582 in the llm-d organization (152). <a href="https://github.com/search?q=org%3Allm-d%20author%3Aasm582%20is%3Apr%20is%3Amerged%20created%3A%3C%3D2026-10-15&amp;type=pullrequests">github.com</a></li>
+      <li id="r-llmd-reviews">GitHub search: llm-d pull requests by others reviewed by asm582 (192 approved, 74 merged). <a href="https://github.com/search?q=org%3Allm-d%20reviewed-by%3Aasm582%20-author%3Aasm582%20is%3Apr%20created%3A%3C%3D2026-10-15&amp;type=pullrequests">github.com</a></li>
+      <li id="r-wva-paper">Malvankar et al., “WVA: A Global Optimization Control Plane for llm-d”, arXiv:2603.09730 (2026); accepted at IEEE CLOUD 2026: “37% improvement in effective throughput and a 10x reduction in request failures compared to HPA”. <a href="https://arxiv.org/abs/2603.09730">arxiv.org</a></li>
+      <li id="r-llmd-adopters">llm-d ADOPTERS.md (27 organizations), Sept 2026. <a href="https://raw.githubusercontent.com/llm-d/llm-d/2f1db2f3452f9b154cc3d1406053382944aa200d/ADOPTERS.md">llm-d/llm-d</a></li>
+      <li id="r-cited-772">Google Patents, US 12,455,772 B2, “Cited By”: filings of Microsoft Technology Licensing, Dell Products and four others. <a href="https://patents.google.com/patent/US12455772B2/en">patents.google.com</a></li>
+      <li id="r-cited-553">Google Patents, US 2025/0028553 A1, “Cited By”: Hitachi, Ltd. (US 2025/0356284 A1). <a href="https://patents.google.com/patent/US20250028553A1/en">patents.google.com</a></li>
+      <li id="r-cncf-wp">CNCF, “Understanding AI Workloads for Kubernetes Scheduling” (Part 1 of 5, Nov 2026); authors include Abhishek Malvankar. <a href="https://www.cncf.io/reports/undestanding-ai-workloads-for-kubernetes-scheduling/">cncf.io</a></li>
+      <li id="r-llmd-roadmap">llm-d-autoscaling issue #422, Roadmap 2026 Q1, items added by asm582. <a href="https://github.com/llm-d/llm-d-autoscaling/issues/422">github.com</a></li>
+      <li id="r-llmd-meetings">llm-d Community Meeting notes, SIG Autoscaling updates (Jul 2025–Oct 2026). <a href="https://docs.google.com/document/d/1-VzYejdGXWYXnneSBRDlU0bo22DC6_TTbjuKeGezvTc/edit?tab=t.0">Google Doc</a></li>
+      <li id="r-llmd-autoscaling-contrib">GitHub contributors graph, llm-d-autoscaling: asm582 third, 157 commits. <a href="https://github.com/llm-d/llm-d-autoscaling/graphs/contributors?from=2025-01-01&amp;to=2026-10-15">github.com</a></li>
+      <li id="r-mcad-owners">MCAD OWNERS file. <a href="https://github.com/project-codeflare/multi-cluster-app-dispatcher/blob/d83fbf21fc342327e1c35fbe5c8e5be270228de2/OWNERS">project-codeflare</a></li>
+      <li id="r-instascale-owners">InstaScale OWNERS file. <a href="https://github.com/project-codeflare/instascale/blob/d9953d6f05cd8de3ef383f896f8985474fd2a212/OWNERS">project-codeflare</a></li>
+      <li id="r-das-owners">DAS operator OWNERS file (openshift/instaslice-operator). <a href="https://github.com/openshift/instaslice-operator/blob/0cddc0688d514feaed2a5f7fdfcc7f0293859548/OWNERS">openshift</a></li>
+      <li id="r-wg-devmgmt">Kubernetes WG Device Management meetings, Apr–Jun 2024: end-user requirements and InstaSlice. <a href="https://www.youtube.com/watch?v=k_ZSGF9OWco">YouTube</a></li>
+      <li id="r-wg-batch">Kubernetes WG Batch meeting notes, 29 Sept 2022 agenda item. <a href="https://docs.google.com/document/d/1XOeUN-K0aKmJJNq7H07r74n-mGgSFyiEDQ3ecwsGhec/edit">Google Doc</a></li>
+      <li id="r-provreq">Kubernetes autoscaler PR #5848: ProvisioningRequest proposal (merged Sept 2023). <a href="https://github.com/kubernetes/autoscaler/pull/5848">github.com</a></li>
+      <li id="r-mig-slides">“Resource Abstractions for Supporting MIG in Kueue”, WG Batch slides: Grove, Hannon, Malvankar, Tardieu (Aug 2024). <a href="https://github.com/user-attachments/files/16818545/BatchWG-MIGResourceAbstraction.pdf">PDF</a></li>
+      <li id="r-kserve-design">“LLM Inference Service CRD in KServe”, approved KServe design document; authors include Abhishek Malvankar. <a href="https://docs.google.com/document/d/11ZQJ2VhTc42S9K4yau2dMs3Q3f4jqWJL_7Sq14C3hzY/edit?tab=t.0">Google Doc</a></li>
+      <li id="r-token-aware">llm-d-benchmark PR #1951: token-aware autoscaling guide (asm582). <a href="https://github.com/llm-d/llm-d-benchmark/pull/1951">github.com</a></li>
+      <li id="r-keda-guide">llm-d PR #2051: KEDA + EPP pool-level saturation autoscaling guide (asm582). <a href="https://github.com/llm-d/llm-d/pull/2051">github.com</a></li>
+      <li id="r-kueue-guide">llm-d PR #2458: Kueue-based replica rebalancing guide (asm582), merged 15 Sept 2026. <a href="https://github.com/llm-d/llm-d/pull/2458">github.com</a></li>
+      <li id="r-slo-guide">llm-d PR #2011: SLO-driven autoscaling (KEDA + predicted latency) by Kaushik Mitra (Google), reviewed and approved by asm582. <a href="https://github.com/llm-d/llm-d/pull/2011">github.com</a></li>
+      <li id="r-kserve-comment">KServe PR #5130, review comment by asm582 asking for a general autoscaling API. <a href="https://github.com/kserve/kserve/pull/5130#discussion_r2860988587">github.com</a></li>
+      <li id="r-kserve-api">KServe v0.17.0 API: autoscaler “scales based on a variety of inference metrics”. <a href="https://github.com/kserve/kserve/blob/c71eba91631b976ff7b111f3061df9af86399e99/pkg/apis/serving/v1alpha2/llm_inference_service_types.go">github.com</a></li>
+      <li id="r-llmd-v05">llm-d v0.5.0 release notes: llm-d-autoscaling becomes a core component (Feb 2026). <a href="https://github.com/llm-d/llm-d/releases/tag/v0.5.0">github.com</a></li>
+      <li id="r-rhoai-llmd">Red Hat OpenShift AI Self-Managed 3.5: Automatically scale Distributed Inference with llm-d. <a href="https://docs.redhat.com/en/documentation/red_hat_openshift_ai_self-managed/3.5/html/deploy_models_using_distributed_inference_with_llm-d/autoscaling-llmd-model-deployments">docs.redhat.com</a></li>
+      <li id="r-kserve017">Dan Sun (KServe co-founder), “Announcing KServe v0.17: Production-Ready LLM Serving”, Mar 2026. <a href="https://kserve.github.io/website/blog/kserve-0.17-release">kserve.github.io</a></li>
+      <li id="r-xas">gke-labs/extensible-workload-autoscaler (xAS) README, Google. <a href="https://github.com/gke-labs/extensible-workload-autoscaler/blob/cfca51d11e4803e8a496ab408b14f5fbbcf63691/README.md">github.com</a></li>
+      <li id="r-imperial">“Scepsy: Serving Agentic Workflows Using Aggregate LLM Pipelines”, Imperial College London, arXiv:2604.15186. <a href="https://arxiv.org/abs/2604.15186">arxiv.org</a></li>
+      <li id="r-ucsd">“Decomposing Predictive Kubernetes Autoscaling for LLM Serving Under Long Startup Delays”, UC San Diego / Univ. of Washington, arXiv:2609.20874. <a href="https://arxiv.org/abs/2609.20874">arxiv.org</a></li>
+      <li id="r-goodserve">“GoodServe: Globally-coordinated Routing of Agentic LLM Inferences”, Shanghai Jiao Tong University et al., arXiv:2605.16867. <a href="https://arxiv.org/abs/2605.16867v1">arxiv.org</a></li>
+      <li id="r-instascale-pr">MCAD PR #199: InstaScale initial commit (asm582), Aug 2022. <a href="https://github.com/project-codeflare/multi-cluster-app-dispatcher/pull/199">github.com</a></li>
+      <li id="r-instascale-blog">Malvankar, Youssef, Arroyo, Tardieu, “InstaScale: Aggregate node scaler for guaranteed execution of AI workloads”, CodeFlare blog (2023). <a href="https://medium.com/codeflare/instascale-aggregate-node-scaler-for-guaranteed-execution-of-ai-workloads-9a065cf76627">medium.com</a></li>
+      <li id="r-mcad-contrib">GitHub contributors graph, MCAD: asm582 second, 131 commits. <a href="https://github.com/project-codeflare/multi-cluster-app-dispatcher/graphs/contributors?from=2019-01-01&amp;to=2026-10-15">github.com</a></li>
+      <li id="r-mcad-quota">MCAD PR #346: Quota management (asm582). <a href="https://github.com/project-codeflare/multi-cluster-app-dispatcher/pull/346">github.com</a></li>
+      <li id="r-mcad-preempt">MCAD PR #493: preemptable candidates (asm582). <a href="https://github.com/project-codeflare/multi-cluster-app-dispatcher/pull/493">github.com</a></li>
+      <li id="r-anyscale-blog">Malvankar and Gekhtman, “Gang Scheduling Ray Clusters on Kubernetes with MCAD”, Anyscale blog (2022). <a href="https://www.anyscale.com/blog/gang-scheduling-ray-clusters-on-kubernetes-with-multi-cluster-app-dispatcher">anyscale.com</a></li>
+      <li id="r-autoscaler-issue">kubernetes/autoscaler #5170: Cluster autoscaler improvements for AI workloads (asm582), with maintainer reply. <a href="https://github.com/kubernetes/autoscaler/issues/5170">github.com</a></li>
+      <li id="r-ibm-fm-stack">IBM Research blog, “A cloud-native, open-source stack for accelerating foundation model innovation” (May 2023). <a href="https://research.ibm.com/blog/openshift-foundation-model-stack">research.ibm.com</a></li>
+      <li id="r-annual-letter">Darío Gil, “IBM Research’s 2023 annual letter” (Feb 2024). <a href="https://research.ibm.com/blog/research-annual-letter-2023">research.ibm.com</a></li>
+      <li id="r-nasa">NASA Earthdata, “NASA and IBM Openly Release Geospatial AI Foundation Model” (Aug 2023). <a href="https://www.earthdata.nasa.gov/news/impact-ibm-hls-foundation-model">earthdata.nasa.gov</a></li>
+      <li id="r-rhoai28">Red Hat OpenShift AI Self-Managed 2.8 release notes. <a href="https://access.redhat.com/documentation/en-us/red_hat_openshift_ai_self-managed/2.8/html-single/release_notes/index">access.redhat.com</a></li>
+      <li id="r-mcad-kwok">Ramani and Kokkila-Schumacher (IBM Research), “Improving Batch Scheduling Performance at Scale Using MCAD and KWOK”, KubeCon NA 2023. <a href="https://www.youtube.com/watch?v=VM6sIo6vFN0">YouTube</a></li>
+      <li id="r-torchx">PyTorch TorchX documentation: Kubernetes-MCAD scheduler. <a href="https://pytorch.org/torchx/main/schedulers/kubernetes_mcad.html">pytorch.org</a></li>
+      <li id="r-aws-sample">aws-samples/aws-do-ray: KubeRay integration with MCAD. <a href="https://github.com/aws-samples/aws-do-ray/blob/9aca2f7a5c587fbad723164b5729e288ace5bf20/Container-Root/ray/deploy/prometheus/kuberay/docs/guidance/kuberay-with-MCAD.md">github.com</a></li>
+      <li id="r-kueue-appwrapper">Kueue documentation: Run an AppWrapper (Kueue v0.11.0). <a href="https://github.com/kubernetes-sigs/kueue/blob/5e0227ec61e30f11bc5ce5aee411af04bb80eb46/site/content/en/docs/tasks/run/appwrappers.md">github.com</a></li>
+      <li id="r-redhat-dev">Singh, Patil, Malvankar, “The benefits of dynamic GPU slicing in OpenShift”, Red Hat Developer (May 2025). <a href="https://developers.redhat.com/articles/2025/05/06/benefits-dynamic-gpu-slicing-openshift">developers.redhat.com</a></li>
+      <li id="r-instaslice-commits">GitHub: commits by asm582 to openshift/instaslice-operator (163). <a href="https://github.com/openshift/instaslice-operator/commits?author=asm582&amp;until=2026-10-15">github.com</a></li>
+      <li id="r-das-design">DAS operator PR #4: design docs (asm582). <a href="https://github.com/openshift/instaslice-operator/pull/4">github.com</a></li>
+      <li id="r-das-packing">DAS operator PR #264: packing at GPU dimension (asm582). <a href="https://github.com/openshift/instaslice-operator/pull/264">github.com</a></li>
+      <li id="r-nvidia-issue">NVIDIA/k8s-device-plugin #767: strategy for MIG-enabled GPUs with no slices (asm582). <a href="https://github.com/NVIDIA/k8s-device-plugin/issues/767">github.com</a></li>
+      <li id="r-pat-467">US 2026/0073467 A1, Multi-instance GPU aware autoscaling in AI model service. <a href="https://patents.google.com/patent/US20260073467A1/en">patents.google.com</a></li>
+      <li id="r-das-docs">Red Hat OpenShift 4.19 documentation: Dynamic Accelerator Slicer (DAS) Operator. <a href="https://github.com/openshift/openshift-docs/blob/401da62e30a0ceb0eed7394faa75be205a81b1ba/hardware_accelerators/das-about-dynamic-accelerator-slicer-operator.adoc">openshift-docs</a></li>
+      <li id="r-nvidia-pr">NVIDIA/k8s-device-plugin PR #806 (Kevin Klues, NVIDIA), merged Jul 2024. <a href="https://github.com/NVIDIA/k8s-device-plugin/pull/806">github.com</a></li>
+      <li id="r-nvidia-release">NVIDIA k8s-device-plugin v0.16.0 release (shipped in GPU Operator v24.6.0). <a href="https://github.com/NVIDIA/k8s-device-plugin/releases/tag/v0.16.0">github.com</a></li>
+      <li id="r-kep2937">Kueue KEP-2937: Configurable Resource Transformers (uses InstaSlice as its example). <a href="https://github.com/kubernetes-sigs/kueue/blob/5bdb7f87b62f755632fddb4570af36e705c05c81/keps/2937-resource-transformer/README.md">github.com</a></li>
+      <li id="r-icpe">Malleni et al., “Evaluating Kubernetes Performance for GenAI Inference”, ICPE 2026, DOI 10.1145/3777884.3796983. <a href="https://arxiv.org/abs/2602.04900v3">arxiv.org</a></li>
+      <li id="r-berkeley">Xing, Qiao, Mo, Cui, Sela, Zhou, Gonzalez, Stoica, “Towards Efficient and Practical GPU Multitasking in the Era of LLM”, arXiv:2508.08448. <a href="https://arxiv.org/abs/2508.08448v1">arxiv.org</a></li>
+      <li id="r-gke">Google Cloud documentation: About GKE Inference Gateway, powered by llm-d. <a href="https://docs.cloud.google.com/kubernetes-engine/docs/concepts/about-gke-inference-gateway">cloud.google.com</a></li>
+      <li id="r-aws">AWS Machine Learning Blog, “Introducing Amazon SageMaker HyperPod Inference Gateway” (Sept 2026). <a href="https://aws.amazon.com/blogs/machine-learning/introducing-amazon-sagemaker-hyperpod-inference-gateway/">aws.amazon.com</a></li>
+      <li id="r-tesla">“Production-Grade LLM Inference at Scale with KServe, llm-d, and vLLM”, llm-d blog, co-authored by Tesla engineers (Apr 2026). <a href="https://llm-d.ai/blog/production-grade-llm-inference-at-scale-kserve-llm-d-vllm">llm-d.ai</a></li>
+      <li id="r-kueue-issue">kubernetes-sigs/kueue #1566: Extend Kueue to support custom resources (asm582). <a href="https://github.com/kubernetes-sigs/kueue/issues/1566">github.com</a></li>
+      <li id="r-llmd-mtg-1">llm-d Community Meeting, 4 Mar 2026, SIG Autoscaling update at 22:10. <a href="https://www.youtube.com/watch?v=2ra0jA--eiU&amp;t=1330s">YouTube</a></li>
+      <li id="r-llmd-mtg-2">llm-d Community Meeting, 27 Aug 2025, SIG Autoscaling update at 21:36. <a href="https://www.youtube.com/watch?v=qc1-rXPfIZw&amp;t=1296s">YouTube</a></li>
+      <li id="r-wg-batch-rec">Kubernetes WG Batch recording, 29 Aug 2024: MIG resource abstraction in Kueue. <a href="https://www.youtube.com/watch?v=5nb_Ut-PLac">YouTube</a></li>
+      <li id="r-scholar">Google Scholar profile of Abhishek Malvankar. <a href="https://scholar.google.com/citations?user=M_jEJukAAAAJ&amp;hl=en">scholar.google.com</a></li>
+      <li id="r-ms-prs">GitHub search: pull requests by asm582 in llm-d ModelService (34). <a href="https://github.com/search?q=repo%3Allm-d%2Fllm-d-model-service%20author%3Aasm582%20is%3Apr&amp;type=pullrequests">github.com</a></li>
+      <li id="r-kserve-reviews">GitHub search: KServe pull requests reviewed by asm582 (#5130, #5194, #3759). <a href="https://github.com/search?q=repo%3Akserve%2Fkserve%20reviewed-by%3Aasm582%20is%3Apr&amp;type=pullrequests">github.com</a></li>
+      <li id="r-kserve-llmisvc">KServe documentation: LLMInferenceService overview. <a href="https://github.com/kserve/website/blob/17fb029521b9e232cb4aecebf4e26686a1d36e57/docs/model-serving/generative-inference/llmisvc/llmisvc-overview.md">github.com</a></li>
+      <li id="r-osc-badge">LinkedIn post: IBM Open Source Strategic Committer badge (Credly). <a href="https://www.linkedin.com/in/abhishekmalvankar9/details/certifications/">linkedin.com</a></li>
+      <li id="r-codeflare-reviews">GitHub search: CodeFlare pull requests by others reviewed by asm582 (84). <a href="https://github.com/search?q=org%3Aproject-codeflare%20reviewed-by%3Aasm582%20-author%3Aasm582%20is%3Apr&amp;type=pullrequests">github.com</a></li>
+      <li id="r-kserve-adopters">KServe adopters list (38 enterprise adopters, incl. AMD, Bloomberg, Cisco, NVIDIA, Tesla). <a href="https://github.com/kserve/website/blob/05c7b4069553814c5023556b0e27226d7430c527/docs/community/adopters.md">github.com</a></li>
+      </ol>
+    </details>
+  </div>
+</section>
+
+<footer>
+  <div class="wrap">© Abhishek Malvankar · Views are my own. These projects are team efforts.</div>
+</footer>
+
+<script>
+/* Contact form: set ONE of these to make the form deliver messages.
+   CONTACT_ENDPOINT: a form backend URL, e.g. "https://formspree.io/f/xxxxxxx" (free; delivers to your inbox, hides your address).
+   CONTACT_EMAIL:    fallback that opens the visitor's mail app (your address becomes visible in the page source). */
+const CONTACT_ENDPOINT = "";
+const CONTACT_EMAIL = "";
+</script>
+<script src="site.js"></script>
+</body>
+</html>
