@@ -236,6 +236,7 @@
 
     <h3 class="minor">Upstream changes I drove</h3>
     <ol class="timeline">
+      <li><span class="when">2021</span> <b>Ray on IBM Spectrum LSF</b>: built the integration for running Ray clusters on HPC <a class="c" href="#r-ray-lsf-repo"></a> and upstreamed the “Deploying on LSF” guide into the Ray docs <a class="c" href="#r-ray-lsf-pr"></a><a class="c" href="#r-ray-lsf-docs"></a></li>
       <li><span class="when">2022→23</span> <b>Kubernetes ProvisioningRequest</b>: from my autoscaler issue <a class="c" href="#r-autoscaler-issue"></a> to the shipped feature <a class="c" href="#r-provreq"></a></li>
       <li><span class="when">2024</span> <b>NVIDIA device plugin v0.16</b>: dynamic MIG support, requested in my issue <a class="c" href="#r-nvidia-issue"></a><a class="c" href="#r-nvidia-pr"></a></li>
       <li><span class="when">2024</span> <b>Kueue resource transformers</b>: built for InstaSlice <a class="c" href="#r-kep2937"></a><a class="c" href="#r-mig-slides"></a></li>
@@ -539,7 +540,7 @@
 <section id="references">
   <div class="wrap">
     <details class="sources" id="sources">
-      <summary><h2>Sources</h2><span>79 public references, pinned to commits where possible. Counts as of Oct 2026.</span></summary>
+      <summary><h2>Sources</h2><span>82 public references, pinned to commits where possible. Counts as of Oct 2026.</span></summary>
       <ol class="refs" id="refs">
       <li id="r-cncf-batch">CNCF TAG Workloads Foundation, Batch subproject README: Subproject Leads Alex Scammon, Marlow Warnicke, Abhishek Malvankar. <a href="https://github.com/cncf/toc/blob/4529bab5d58de7556eba16a16808f3c4bb4dce69/tags/tag-workloads-foundation/subprojects/batch/README.md">cncf/toc</a></li>
       <li id="r-llmd-sigs">llm-d Special Interest Groups (SIGS.md): SIG Autoscaling leadership. <a href="https://github.com/llm-d/llm-d/blob/1c8dae3b11f251ee906d6bed704ebfd31eed82e8/SIGS.md">llm-d/llm-d</a></li>
@@ -620,6 +621,9 @@
       <li id="r-pytorch-fsdp">PyTorch blog, “Scaling PyTorch FSDP for Training Foundation Models on IBM Cloud”, Acknowledgements: thanks Abhishek Malvankar among the IBM Research team. <a href="https://pytorch.org/blog/scaling-pytorch-fsdp-for-training-foundation-models-on-ibm-cloud/">pytorch.org</a></li>
       <li id="r-prithvi-vela">IBM Research blog, “IBM open sources the largest NASA AI model on Hugging Face” (Aug 2023): “IBM trained the model on its AI supercomputer, Vela”. The CodeFlare stack has run training on Vela since late 2022 <a href="#r-ibm-fm-stack">(see source)</a>. <a href="https://research.ibm.com/blog/nasa-hugging-face-ibm">research.ibm.com</a></li>
       <li id="r-prithvi-paper">Jakubik et al. (IBM, NASA), “Foundation Models for Generalist Geospatial Artificial Intelligence”, arXiv:2310.18660: “All the pre-training runs were conducted in the IBM watsonx platform using up to 64 NVIDIA A100 GPUs.” <a href="https://arxiv.org/abs/2310.18660">arxiv.org</a></li>
+      <li id="r-ray-lsf-repo">IBMSpectrumComputing/ray-integration: Ray with LSF, batch or interactive DL workloads; commits by asm582 from Jun 2021. <a href="https://github.com/IBMSpectrumComputing/ray-integration/commits/main/?author=asm582">github.com</a></li>
+      <li id="r-ray-lsf-pr">ray-project/ray PR #16438: “[docs] ray LSF integration” (asm582), merged 17 Jun 2021. <a href="https://github.com/ray-project/ray/pull/16438">github.com</a></li>
+      <li id="r-ray-lsf-docs">Ray documentation: Deploying on LSF (community-supported cluster deployment). <a href="https://docs.ray.io/en/latest/cluster/vms/user-guides/community/lsf.html">docs.ray.io</a></li>
       </ol>
     </details>
   </div>
