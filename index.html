@@ -78,6 +78,7 @@
   <div class="wrap">
     <a class="brand" href="#top"><img src="img/avatar-96.jpg" alt="" width="34" height="34"><span>Abhishek Malvankar</span></a>
     <ul>
+      <li><a href="#scope">How I work</a></li>
       <li><a href="#leadership">Leadership</a></li>
       <li><a href="#impact">Impact</a></li>
       <li><a href="#recognition">Recognition</a></li>
@@ -96,7 +97,7 @@
       <div class="hero-text">
     <div class="eyebrow">IBM Research · Kubernetes · AI infrastructure</div>
     <h1>Abhishek Malvankar</h1>
-    <p class="lede">I build and lead efficient open-source AI infrastructure, and turn it into commercial products: <b>Red Hat OpenShift AI</b> <a class="c" href="#r-rhoai-llmd"></a>, <b>Red Hat OpenShift</b> <a class="c" href="#r-das-docs"></a> and <b>IBM watsonx</b> <a class="c" href="#r-ibm-fm-stack"></a>.</p>
+    <p class="lede">I set the direction for efficient AI infrastructure on Kubernetes. My designs ship in <b>Red Hat OpenShift AI</b> <a class="c" href="#r-rhoai-llmd"></a>, <b>Red Hat OpenShift</b> <a class="c" href="#r-das-docs"></a> and <b>IBM watsonx</b> <a class="c" href="#r-ibm-fm-stack"></a>.</p>
     <div class="roles">
       <span class="chip">CNCF Batch subproject lead <a class="c" href="#r-cncf-batch"></a></span>
       <span class="chip">Kubernetes contributor <a class="c" href="#r-k8s-member"></a></span>
@@ -119,13 +120,43 @@
     <div class="stats">
       <a class="stat" href="#patents"><span class="n">37</span><span class="l">patent families · 21 granted</span></a>
       <a class="stat" href="#talks"><span class="n">8</span><span class="l">KubeCon talks, 2023–2027</span></a>
-      <a class="stat" href="#impact"><span class="n">152</span><span class="l">merged PRs in llm-d</span></a>
+      <a class="stat" href="#upstream"><span class="n">5</span><span class="l">upstream projects changed by my designs</span></a>
       <a class="stat" href="#impact"><span class="n">+37%</span><span class="l">throughput vs. Kubernetes HPA</span></a>
       <a class="stat" href="#recognition"><span class="n">9</span><span class="l">program committees &amp; review boards</span></a>
       <a class="stat" href="#patents"><span class="n">3</span><span class="l">Microsoft, Dell, Hitachi cite my patents</span></a>
     </div>
   </div>
 </header>
+
+<!-- PRINCIPAL SCOPE -->
+<section id="scope">
+  <div class="wrap">
+    <h2>How I work</h2>
+    <p class="sub">Four patterns repeat in all my work.</p>
+    <div class="grid2">
+      <div class="card">
+        <div class="icon">→</div>
+        <h3>I set the direction</h3>
+        <p>Kubernetes was made for web services, not for AI jobs. Since 2021, I close this gap one step at a time: gang scheduling, then GPU slices, then token-aware autoscaling <a class="c" href="#r-llmd-roadmap"></a>. Each step now ships upstream <a class="c" href="#r-kueue-appwrapper"></a><a class="c" href="#r-kep2937"></a><a class="c" href="#r-llmd-v05"></a>.</p>
+      </div>
+      <div class="card">
+        <div class="icon">⇄</div>
+        <h3>I align many companies</h3>
+        <p>My issues and reviews changed Kubernetes, NVIDIA, Kueue and KServe <a class="c" href="#r-provreq"></a><a class="c" href="#r-nvidia-pr"></a><a class="c" href="#r-kueue-issue"></a><a class="c" href="#r-kserve-comment"></a>. I wrote the KServe LLM serving design with Bloomberg, Nutanix and Red Hat <a class="c" href="#r-kserve-design"></a>. Different companies, one design.</p>
+      </div>
+      <div class="card">
+        <div class="icon">✓</div>
+        <h3>I make other engineers faster</h3>
+        <p>In llm-d, I approve more pull requests than I write <a class="c" href="#r-llmd-reviews"></a><a class="c" href="#r-llmd-prs-merged"></a>. I am an approver on four projects <a class="c" href="#r-llmd-owners"></a><a class="c" href="#r-mcad-owners"></a><a class="c" href="#r-instascale-owners"></a><a class="c" href="#r-das-owners"></a>. I bring the Kueue, Volcano, Armada and YuniKorn teams to one table <a class="c" href="#r-cncf-batch"></a>.</p>
+      </div>
+      <div class="card">
+        <div class="icon">◆</div>
+        <h3>I turn research into products</h3>
+        <p>I do not stop at the paper. My work ships in Red Hat OpenShift AI, Red Hat OpenShift and IBM watsonx <a class="c" href="#r-rhoai-llmd"></a><a class="c" href="#r-das-docs"></a><a class="c" href="#r-ibm-fm-stack"></a>. It trained IBM Granite and NASA–IBM Prithvi <a class="c" href="#r-annual-letter"></a><a class="c" href="#r-prithvi-vela"></a>.</p>
+      </div>
+    </div>
+  </div>
+</section>
 
 <!-- LEADERSHIP -->
 <section id="leadership">
@@ -296,7 +327,7 @@
     </div>
     <p class="note">Project-level adoption of llm-d, CodeFlare and InstaSlice, which are team efforts.</p>
 
-    <h3 class="minor">Upstream changes I drove</h3>
+    <h3 class="minor" id="upstream">Upstream changes I drove</h3>
     <ol class="timeline">
       <li><span class="when">2021</span> <b>Ray on IBM Spectrum LSF</b>: built the integration for running Ray clusters on HPC <a class="c" href="#r-ray-lsf-repo"></a> and upstreamed the “Deploying on LSF” guide into the Ray docs <a class="c" href="#r-ray-lsf-pr"></a><a class="c" href="#r-ray-lsf-docs"></a></li>
       <li><span class="when">2022→23</span> <b>Kubernetes ProvisioningRequest</b>: from my autoscaler issue <a class="c" href="#r-autoscaler-issue"></a> to the shipped feature <a class="c" href="#r-provreq"></a></li>
