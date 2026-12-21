@@ -1,0 +1,4 @@
+User-agent: *
+Allow: /
+
+Sitemap: https://asm582.github.io/sitemap.xml
